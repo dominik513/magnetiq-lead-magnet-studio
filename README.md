@@ -1,32 +1,66 @@
-# React + TypeScript + Vite
+# MAGNETIQ — Генератор лид-магнитов
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+MAGNETIQ — веб-приложение для создания, редактирования и управления маркетинговыми лид-магнитами. Позволяет формировать материалы для привлечения потенциальных клиентов, настраивать структуру контента и сохранять проекты в удобном рабочем пространстве.
 
-Currently, two official plugins are available:
+## Запуск
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Установка зависимостей:
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Запуск проекта:
+
+```bash
+npm run dev
+```
+
+Сборка production-версии:
+
+```bash
+npm run build
+```
+
+Предпросмотр сборки:
+
+```bash
+npm run preview
+```
+
+## Возможности
+
+- Создание лид-магнитов на основе заданной темы и целевой аудитории.
+- Поддержка нескольких форматов: чек-листы, гайды, шаблоны, мини-курсы, инфографика и рабочие тетради.
+- Генерация структурированного контента на основе встроенных шаблонов.
+- Визуальный редактор с настройкой содержимого и блоков.
+- Управление проектами: создание, редактирование, дублирование и удаление.
+- Библиотека готовых шаблонов.
+- Сохранение проектов в LocalStorage.
+- Современный интерфейс с адаптацией под рабочий процесс пользователя.
+
+## Технологии
+
+- React
+- TypeScript
+- Vite
+- React Router
+- dnd-kit
+- Lucide React
+- jsPDF
+- html2canvas
+
+## Структура проекта
+
+```text
+src/
+├── assets/          # Изображения и ресурсы
+├── components/      # Компоненты интерфейса
+│   ├── editor/      # Редактор контента
+│   ├── layout/      # Компоненты макета
+│   └── ui/          # UI-компоненты
+├── context/         # Контекст приложения
+├── lib/             # Логика, типы и хранилище
+├── pages/           # Страницы приложения
+└── App.tsx          # Главный компонент
+```
